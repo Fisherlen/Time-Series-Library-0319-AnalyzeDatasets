@@ -94,7 +94,34 @@ See our latest paper [[TimesNet]](https://arxiv.org/abs/2210.02186) for the comp
 ## Getting Started
 
 ### Prepare Data
+
+#### Option 1: Download from Cloud Storage
 You can obtain the well-preprocessed datasets from [[Google Drive]](https://drive.google.com/drive/folders/13Cg1KYOlzM5C7K8gK8NfC-F3EYxkM3D2?usp=sharing), [[Baidu Drive]](https://pan.baidu.com/s/1r3KhGd0Q9PJIUZdfEYoymg?pwd=i9iy) or [[Hugging Face]](https://huggingface.co/datasets/thuml/Time-Series-Library). Then place the downloaded data in the folder `./dataset`.
+
+#### Option 2: Automatic Download (Recommended)
+We provide convenient scripts to automatically download all datasets from Hugging Face:
+
+```bash
+# Download all datasets
+python download_datasets.py
+
+# Or download missing datasets only
+python download_missing.py
+
+# Test if datasets are loaded correctly
+python test_datasets.py
+
+# Analyze dataset statistics
+python analyze_datasets.py
+```
+
+**Note:** The `dataset/` directory is excluded from git tracking due to large file sizes. Please use the scripts above to download datasets after cloning the repository.
+
+**Available Datasets:**
+- **Long-term Forecasting:** ETTh1, ETTh2, ETTm1, ETTm2, exchange_rate, national_illness, traffic, weather
+- **Anomaly Detection:** PSM, SWAT, MSL, SMAP, SMD
+
+See `数据集安装说明.md` and `数据集分析报告.md` for detailed dataset information and analysis.
 
 ### Installation
 1. Clone this repository.
